@@ -1,4 +1,4 @@
-# Welcome to the GoldenCheetah OpenData wiki
+# Welcome
 
 ## Why are you doing this?
 
